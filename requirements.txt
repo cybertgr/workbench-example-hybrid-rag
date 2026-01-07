@@ -10,3 +10,4 @@ sentence_transformers==2.7.0
 GitPython==3.1.41
 python-dotenv==1.0.1
 text-generation==0.6.1
+aiohttp>=3.13.3 # not directly required, pinned by Snyk to avoid a vulnerability
